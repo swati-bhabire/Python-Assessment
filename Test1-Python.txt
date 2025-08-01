@@ -1,0 +1,62 @@
+1. Explain Operators in Python
+   Following are the type of Operators:
+	1. Arithmetic Operator:
+		+ : use for Addition
+		- : Subtraction
+		* : Multiplication
+		/ : Divsion
+		//: Floor Division - precision value can be skip
+		% : Modular - finding the reminder
+		**: Exponentition - Multiplication of first value with second value times
+
+	2. Logical Operator:
+		and : T and T = T otherwise false 
+		or  : F or F  = F otherwise true
+		not : Reverse the condition
+			T -> F 
+		      	F -> T
+
+	3. Assignment Operator:
+		=  : Assigning value
+		+= : Increment value
+		-= : Decrement value
+		*= : Multiply value
+		/= : Divide value
+
+	4. Comparison Operator:
+		<  : less than
+		>  : greater than
+		<= : less than equal to
+		>= : greater than equal to
+		== : check equal values
+		!= : check not equal values
+
+2. Explain use of break, continue & pass
+	Break    : We can use break statment for exit the loop
+	continue : We can use continue statement for skip the value
+	pass     : using pass nothing happens, like a placeholder
+
+3. write syntax of while & for in loop in python
+	Syntax:
+		1. while(condition):
+		2. for item in range:
+
+4. WAP to accept the number & check number is Armstrong number or not
+	num = int(input("Enter a number: "))
+	sum = 0
+	temp = num
+	while temp > 0:
+    		digit = temp % 10
+    		sum += digit * digit * digit
+    		temp //= 10
+	if sum == num:
+    		print("an Armstrong number")
+	else:
+    		print("Not an Armstrong number")
+	
+5. WAP to accept the number & check number is palindrome or not
+	num = int(input("Enter a number: "))
+	if str(num) == str(num)[::-1]:
+    		print("Pallindrome")
+	else:
+    		print("Not Pallindrome")
