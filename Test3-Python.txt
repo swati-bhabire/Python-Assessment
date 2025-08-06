@@ -1,0 +1,51 @@
+each carry 5 marks 
+Total 25 Marks
+Duration : 1 hr
+
+Q1.
+Explain the concept of a class in Python. What is the purpose of the __init__ method? Give a simple example to support your explanation.
+
+Class :- Class is a set of attributes, methods that we can create objects.
+__init__ :- This method used to initialize objects of a class. This method takes self parameter as a first parameter.
+Example:
+	class Person:
+	   def __init__(self, name)
+	       self.name = name
+	   def greet(self):
+	       print("Hi, my name is: ", self.name)
+
+	p = Person('Swati')
+	p.greet()
+
+In above example Person is a class. init method takes argument name of the person. when p object executed it will call __init__ method which will get p.name
+
+Q2.
+What is exception handling in Python? Explain with an example how try, except, and finally blocks work together.
+   This is used to manage runtime errors.
+   Try Block :- If exception occurs in try block, all the execution is stopped and it control goes to except block.
+   Except Block :- This is used to catch the exception that comes from try block
+   Finally Block :- This block is always executes, whether try or except block is executed.
+
+Q3.
+What is list comprehension in Python? How is it different from a traditional for loop? Write a simple example of both methods for creating a list of squares from 1 to 5.
+
+Q4.
+Write a Python class called Rectangle that has two attributes: length and width. Include a method area() that returns the area of the rectangle. Create an object of this class and print the area.
+
+class Rectangle:
+    def __init__(self, l, w)
+       self.length = l
+       self.width = w
+    def area(self):
+       return self.length * self.width
+new_rectangle = Rectangle(3, 5)
+print(f"Area of rectangle: {new_rectangle.area()}")
+
+Q5.
+Write a Python program that:
+
+Takes a list of numbers [10, 20, 'a', 30, 'b']
+
+Uses list comprehension to create a new list with squares of only the valid (integer) numbers
+
+Use exception handling to ignore invalid entries (non-integers)
